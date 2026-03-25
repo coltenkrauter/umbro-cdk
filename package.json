@@ -30,8 +30,8 @@
 		"verify-setup": "npm run node -- ./scripts/verify-setup.ts"
 	},
 	"dependencies": {
-		"@aws-sdk/client-cloudformation": "^3.864.0",
-		"@aws-sdk/client-dynamodb": "^3.864.0",
+		"@aws-sdk/client-cloudformation": "^3.1016.0",
+		"@aws-sdk/client-dynamodb": "^3.1016.0",
 		"@krauters/structures": "^1.3.0",
 		"@vercel/sdk": "^1.10.4"
 	},
